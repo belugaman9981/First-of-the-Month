@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2e8">
+  <title>First of the Mooonth</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="card">
+    <div class="badge" aria-hidden="true">🐄</div>
+    <p class="eyebrow">A VERY IMPORTANT MONTHLY REMINDER</p>
+    <h1>First of the <span>mooonth.</span></h1>
+    <p class="intro">When the first rolls around, the cows roll in. Keep this page open and we'll bring the dance party to you.</p>
+    <div class="next">
+      <span class="next-label">NEXT COW PARTY</span>
+      <strong id="next-date"></strong>
+      <span class="status"><span aria-hidden="true">●</span> Watching your local date</span>
+    </div>
+    <button id="preview" type="button">Preview the party <span aria-hidden="true">↗</span></button>
+    <p class="footnote">No sign-up, no fuss. Just cows. Keep this tab open for the reminder.</p>
+  </main>
+
+  <section id="party" class="party" aria-labelledby="party-title" hidden>
+    <div class="cows" aria-hidden="true">
+      <span>🐄</span><span>🐄</span><span>🐄</span><span>🐄</span>
+      <span>🐄</span><span>🐄</span><span>🐄</span><span>🐄</span>
+      <span>🐄</span><span>🐄</span><span>🐄</span><span>🐄</span>
+    </div>
+    <div class="party-message">
+      <p class="eyebrow">THE HERD HAS ARRIVED</p>
+      <h2 id="party-title">It's the first of the mooonth!</h2>
+      <p>Time to moooove.</p>
+      <button id="dismiss" type="button">Until next time <span aria-hidden="true">✦</span></button>
+    </div>
+  </section>
+</body>
+</html>
