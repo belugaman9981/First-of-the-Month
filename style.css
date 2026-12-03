@@ -133,6 +133,24 @@ button span { margin-left: 8px; }
 
 .party-message h2 { font-size: clamp(34px, 7vw, 52px); }
 .party-message p:not(.eyebrow) { color: #73786f; margin-bottom: 24px; }
+.song-player {
+  width: min(100%, 280px);
+  height: min(34vh, 350px);
+  min-height: 180px;
+  margin: 0 auto 8px;
+}
+.song-player iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 12px;
+}
+.song-link {
+  display: inline-block;
+  margin: 0 0 20px;
+  color: #617e55;
+  font-size: 13px;
+}
 
 @keyframes dance {
   from { transform: translateY(0) rotate(-15deg); }
